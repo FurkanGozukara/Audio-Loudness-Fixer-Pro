@@ -1,0 +1,21 @@
+# Audio Loudness Optimizer for YouTube - Python Dependencies
+# Install all at once: pip install -r requirements.txt
+
+# Core audio processing
+librosa>=0.9.0              # Audio analysis and processing
+soundfile>=0.11.0           # Audio file I/O (supports FLAC, WAV, MP3)
+pyloudnorm>=0.1.0          # LUFS loudness measurement (ITU-R BS.1770-4 standard)
+
+# Scientific computing
+numpy>=1.21.0              # Numerical operations and array processing
+scipy>=1.7.0               # Signal processing and filtering
+
+# Visualization
+matplotlib>=3.4.0          # Plotting waveforms and frequency spectra
+
+# User interface
+tqdm>=4.62.0               # Progress bars
+
+# Optional but recommended for better performance
+numba>=0.54.0              # JIT compilation for faster processing
+

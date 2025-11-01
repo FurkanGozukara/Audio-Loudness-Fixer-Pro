@@ -9,13 +9,20 @@ This setup processes your audio to be perfectly optimized for YouTube:
   - ZERO quality loss (using lossless FLAC format)
 
 ================================================================================
-QUICK START
+QUICK START (RECOMMENDED)
 ================================================================================
 
 1. Place your audio file as: input.flac
 
-2. Run the processing script:
-   > python fix_audio_loudness.py
+2. Run the FAST processing script with progress bars:
+   > python fix_audio_loudness_fast.py
+   
+   You'll see real-time progress:
+   - Loading progress
+   - Compression progress (with CPU core usage)
+   - Normalization progress
+   - Export progress
+   - Total processing time
    
    This will create: output.flac (optimized audio)
 
@@ -25,6 +32,13 @@ QUICK START
 4. Import output.flac into DaVinci Resolve and sync with your video
 
 5. Export and upload to YouTube!
+
+================================================================================
+ALTERNATIVE (Slower, no progress bars)
+================================================================================
+
+If you prefer the basic version:
+   > python fix_audio_loudness.py
 
 ================================================================================
 WHAT THE SCRIPT DOES
