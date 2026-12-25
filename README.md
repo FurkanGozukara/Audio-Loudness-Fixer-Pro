@@ -1,3 +1,70 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Audio Loudness Fixer Pro: Normalize Audio to -14 LUFS for YouTube
+
+**Python tools by SECourses that even out quiet and loud parts, set audio to -14 LUFS for YouTube and hold peaks at -1 dBFS.**
+
+<a href="https://www.patreon.com/c/SECourses"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="SECourses on Patreon"></a>
+<a href="https://furkangozukara.com/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/@SECourses"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **Made for SECourses Patreon members.** Our own 1-click installers, apps and updates are on Patreon: **[SECourses on Patreon](https://www.patreon.com/c/SECourses)**
+>
+> Not a member, or want to use it in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+
+Audio Loudness Fixer Pro compresses the loud parts, raises the quiet ones, sets the whole file to a target loudness and limits the peaks. It reads FLAC, WAV or MP3 and writes a FLAC file that you put back into your video editor.
+
+It suits lectures, podcasts, voice recordings and tutorial videos, where viewers should not have to change the volume. Separate scripts measure loudness, clipping, noise, hum and the difference between the original and the result.
+
+## What you get
+
+- One command: `python fix_audio_loudness_fast.py` turns `input.flac` into `output.flac`
+- Target loudness, compression ratio, gain and peak limit can be changed in the script
+- Uses all CPU cores and needs no graphics card
+- `analyze_output.py` checks the loudness and the peaks of the result
+- `analyze_noise.py` looks for hiss, rumble and 50 or 60 Hz mains hum
+
+## 📖 Guides on furkangozukara.com
+
+- [Voice, Text-to-Speech, Transcription and Music AI](https://furkangozukara.com/topics/voice-tts-music/): Ultimate TTS and voice cloning, IndexTTS, RVC, Whisper-WebUI transcription, ACE-Step and LeVo song generators, MMAudio and other audio apps.
+- [Best Local TTS Voice Cloning in 2026 With IndexTTS 2.5, OmniVoice and AuK](https://furkangozukara.com/guides/best-local-tts-voice-cloning/): Best local TTS voice cloning 2026 options compared, with IndexTTS 2.5, OmniVoice and AuK for cloning and training, RVC for conversion, and GPUs from 6 GB.
+- [AI Text to Speech (TTS), Voice Cloning & Speech to Text Tutorials](https://furkangozukara.com/playlists/tts-tutorials/): Generate natural speech from text and clone a voice from a short sample on your own PC.
+- [AI Music & Song Generation Tutorials: ACE-Step, LeVo and More](https://furkangozukara.com/playlists/music-and-song-generation-ai-models/): Make full songs with vocals and lyrics using local AI music generators on your own PC.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Ultimate TTS: Voice Cloning & Training App With IndexTTS 2.5 & OmniVoice](https://www.patreon.com/posts/139297407)**: Ultimate Text to Speech Generator clones any voice from a short clip and trains your own voice; IndexTTS 2.5 made 31 s of speech in 18 s on an RTX 5090. ([guide](https://furkangozukara.com/apps/ultimate-tts-voice-cloning-training-app-with-indextts-2-5-omnivoice/))
+- **[Whisper-WebUI Premium: Fast Speech to Text Transcription App, 1-Click](https://www.patreon.com/posts/145395299)**: Whisper-WebUI Premium turns video or audio into subtitles in 100 languages; its INT8 engine transcribed a 1 hour 29 minute lecture in 32 seconds. ([guide](https://furkangozukara.com/apps/whisper-webui-premium-fast-speech-to-text-transcription-app-1-click/))
+- **[ACE-Step 1.5 XL Premium: Music & Song Generator With 1-Click Install](https://www.patreon.com/posts/157675060)**: ACE-Step 1.5 XL Premium generates full songs locally with the Turbo, SFT and Base models; the V8 INT8 update makes SFT and Base songs up to 1.9x faster. ([guide](https://furkangozukara.com/apps/ace-step-1-5-xl-premium-music-song-generator-with-1-click-install/))
+- **[RVC WebUI Premium: 1-Click Voice Conversion and Training App](https://www.patreon.com/posts/149104996)**: RVC WebUI Premium converts and trains voices, with real-time microphone voice changing, voice merging and batch folder processing, using under 4 GB VRAM. ([guide](https://furkangozukara.com/apps/rvc-webui-premium-1-click-voice-conversion-and-training-app/))
+
+## ❓ Questions and answers
+
+**What loudness should audio for YouTube have?**
+
+-14 LUFS is the target that this tool uses for YouTube, with peaks at or below -1 dBFS.
+
+**How do I fix a video whose sound is quiet in some parts and loud in others?**
+
+Export the sound as `input.flac`, run `python fix_audio_loudness_fast.py`, and put `output.flac` back into the video editor.
+
+**Can I use it for podcasts?**
+
+Yes. Set `target_lufs` to -16 in the script. A table with the targets of other platforms is below.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+<!-- SECOURSES:END -->
+
 # Audio Loudness Optimizer for YouTube
 
 > **Professional audio processing toolkit to optimize your audio for YouTube with consistent loudness, no clipping, and broadcast-quality results.**
